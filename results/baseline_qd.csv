@@ -1,0 +1,4 @@
+model,logrmse_ipred,mdape_auc_pct,mdape_cmax_pct,pi95_pct,npde_mean,npde_sd
+ConstrainNODE-PK,0.193,2.11,21.34,96.9,-0.017,0.943
+DoseJump-NODE,0.22,6.34,14.94,95.0,0.004,0.87
+Kernel-MLP (positive),0.237,4.77,22.87,95.6,-0.087,0.941

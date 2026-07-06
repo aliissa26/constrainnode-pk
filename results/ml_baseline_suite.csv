@@ -1,0 +1,7 @@
+model,evaluation,n_settings,mean_abs_pi95_error_pp,max_abs_pi95_error_pp,mean_abs_npde_sd_error,notes
+ConstrainNODE-PK,full_eight_dataset_pop,8,1.3,2.9,0.09,POP calibration across six simulated cohorts plus ARK and Tobramycin
+Kernel-MLP,full_eight_dataset_pop,8,3.8,7.5,0.18,POP calibration across six simulated cohorts plus ARK and Tobramycin
+DoseJump-NODE,full_eight_dataset_pop,8,5.5,12.0,0.24,POP calibration across six simulated cohorts plus ARK and Tobramycin
+ConstrainNODE-PK,strict_qd_to_tid_multidose,3,1.8,3.4,NA,strict transfer over the multidose simulated settings
+Kernel-MLP,strict_qd_to_tid_multidose,3,5.0,8.5,NA,strict transfer over the multidose simulated settings
+DoseJump-NODE,strict_qd_to_tid_multidose,3,18.0,49.2,NA,strict transfer over the multidose simulated settings

@@ -1,0 +1,26 @@
+{
+  "configs": [
+    "configs/drug1c_single.json",
+    "configs/drug1c_multi_qd.json",
+    "configs/drug2c_single.json",
+    "configs/drug2c_multi_qd.json",
+    "configs/drug3c_single.json",
+    "configs/drug3c_multi_qd.json",
+    "configs/ark_iohexol.json",
+    "configs/tobramycin.json"
+  ],
+  "transfer_pairs": [
+    {
+      "source": "drug1c_multi_qd",
+      "target": "drug1c_multi_tid"
+    },
+    {
+      "source": "drug2c_multi_qd",
+      "target": "drug2c_multi_tid"
+    },
+    {
+      "source": "drug3c_multi_qd",
+      "target": "drug3c_multi_tid"
+    }
+  ]
+}

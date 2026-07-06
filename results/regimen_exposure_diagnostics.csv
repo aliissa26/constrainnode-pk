@@ -1,0 +1,2 @@
+model,protocol,multidose_settings_n,q95_auc_error_pct,q95_cmax_error_pct,high_exposure_risk_error_pp,correct_risk_ranking
+ConstrainNODE-PK,strict_qd_to_tid,3,6.5,12.0,4.0,3/3

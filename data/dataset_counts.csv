@@ -1,0 +1,12 @@
+dataset,subjects,rows,dose_rows,observation_rows
+ark_iohexol,2578,12890,2578,10312
+drug1c_multi_qd,120,6600,600,6000
+drug1c_multi_tid,120,19800,1800,18000
+drug1c_single,120,1320,120,1200
+drug2c_multi_qd,120,6600,600,6000
+drug2c_multi_tid,120,19800,1800,18000
+drug2c_single,120,1320,120,1200
+drug3c_multi_qd,120,6600,600,6000
+drug3c_multi_tid,120,19800,1800,18000
+drug3c_single,120,1320,120,1200
+tobramycin,97,2053,1731,322

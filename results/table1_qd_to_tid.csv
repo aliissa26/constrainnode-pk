@@ -1,0 +1,5 @@
+dataset,model,logrmse_ipred,mdape_auc_pct,mdape_cmax_pct,pi95_pct,npde_mean,npde_sd
+drug2c_multi_tid,NLME (nlmixr2),0.166,4.53,20.22,94.9,0.014,1.061
+drug2c_multi_tid,ConstrainNODE-PK,0.169,1.95,16.34,95.6,0.009,0.975
+drug2c_multi_tid,Kernel-MLP (positive),0.199,5.11,27.71,96.4,0.012,0.768
+drug2c_multi_tid,DoseJump-NODE,0.847,88.54,180.13,45.8,-0.722,2.061

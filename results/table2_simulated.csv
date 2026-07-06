@@ -1,0 +1,13 @@
+dataset,model,logrmse_ipred,mdape_auc_pct,mdape_cmax_pct,pi95_pct,npde_mean,npde_sd
+drug1c_single,ConstrainNODE-PK,0.192,2.47,11.99,96.7,-0.083,1.064
+drug1c_single,NLME (nlmixr2),0.248,2.3,9.5,95.0,0.049,0.977
+drug1c_multi_qd,ConstrainNODE-PK,0.166,1.29,15.45,94.2,-0.117,0.96
+drug1c_multi_qd,NLME (nlmixr2),0.24,0.9,15.9,93.9,0.015,1.024
+drug2c_single,ConstrainNODE-PK,0.169,2.5,12.67,93.8,0.076,1.133
+drug2c_single,NLME (nlmixr2),0.165,2.2,6.2,94.6,0.054,0.984
+drug2c_multi_qd,ConstrainNODE-PK,0.193,2.11,21.34,96.9,-0.017,0.943
+drug2c_multi_qd,NLME (nlmixr2),0.154,0.9,12.1,93.4,0.019,1.054
+drug3c_single,ConstrainNODE-PK,0.167,3.21,10.24,94.3,-0.093,1.092
+drug3c_single,NLME (nlmixr2),0.158,2.2,5.8,95.7,0.068,0.952
+drug3c_multi_qd,ConstrainNODE-PK,0.185,1.61,16.92,96.0,-0.015,0.925
+drug3c_multi_qd,NLME (nlmixr2),0.149,0.6,12.4,93.2,0.007,1.062

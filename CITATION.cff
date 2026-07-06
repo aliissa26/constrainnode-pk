@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "A Structure-Constrained Neural Simulator for Population PK under Regimen Shift (ConstrainNODE-PK)"
+authors:
+  - family-names: Issa
+    given-names: Ali
+  - family-names: Sahota
+    given-names: Tarjinder
+  - family-names: Buil-Bruna
+    given-names: Núria
+  - family-names: Standing
+    given-names: Joseph F
+  - family-names: Kloprogge
+    given-names: Frank
+year: 2026
+conference: "Machine Learning for Healthcare"

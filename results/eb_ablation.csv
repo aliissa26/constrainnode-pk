@@ -1,0 +1,5 @@
+dataset,protocol,model,calibration,pi95_pct,npde_mean,npde_sd,note
+drug2c_multi_tid,strict_qd_to_tid,ConstrainNODE-PK,pre_EB,93.8,NA,1.04,pre-EB NPDE mean was not retained in the run log
+drug2c_multi_tid,strict_qd_to_tid,ConstrainNODE-PK,post_EB,95.6,0.009,0.975,train plus validation EB
+drug2c_multi_tid,strict_qd_to_tid,Kernel-MLP,post_EB,96.4,0.012,0.768,train plus validation EB
+drug2c_multi_tid,strict_qd_to_tid,DoseJump-NODE,post_EB,45.8,-0.722,2.061,train plus validation EB

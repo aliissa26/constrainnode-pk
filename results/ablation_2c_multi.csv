@@ -1,0 +1,6 @@
+variant,logrmse_ipred,mdape_auc_pct,mdape_cmax_pct,pi95_pct,npde_mean,npde_sd,forecast_logrmse
+Full model,0.193,2.11,21.34,96.9,-0.017,0.943,0.289
+Prior without regimen conditioning,0.193,1.81,21.34,92.2,0.008,0.957,0.288
+Single-exponential kernel,0.215,5.28,24.04,95.6,0.025,0.912,0.27
+Uniform likelihood weighting,0.213,4.38,16.6,95.9,-0.04,0.826,0.296
+No residual ODE,0.236,6.35,26.06,97.9,0.002,0.815,0.413

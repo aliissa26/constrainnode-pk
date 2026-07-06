@@ -1,0 +1,5 @@
+dataset,model,logrmse_ipred,mdape_auc_pct,mdape_cmax_pct,pi95_pct,npde_mean,npde_sd
+ark_iohexol,ConstrainNODE-PK,0.164,5.38,15.05,94.5,-0.043,1.02
+ark_iohexol,NLME (nlmixr2),0.171,11.34,15.19,95.2,-0.052,1.028
+tobramycin,ConstrainNODE-PK,0.18,5.15,10.8,94.7,-0.026,0.933
+tobramycin,NLME (nlmixr2),0.175,7.71,5.14,96.7,0.088,0.899
